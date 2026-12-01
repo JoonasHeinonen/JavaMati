@@ -9,8 +9,8 @@ import javafx.scene.layout.HBox;
 public class MapControl {
 
 	public HBox controls() {
-		Button circleButton = new Button("Circle");
-		Button squareButton = new Button("Square");
+		Button circleButton = new Button("Log in");
+		Button squareButton = new Button("Log off");
 		return new HBox(20, circleButton, squareButton);
 	}
 
