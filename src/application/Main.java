@@ -15,7 +15,7 @@ import javafx.scene.web.WebView;
 
 public class Main extends Application {
 
-	final int[] dimensions = {640, 480};
+	final int[] dimensions = {800, 600};
 	
 	@Override
 	public void start(Stage primaryStage) {
@@ -45,7 +45,7 @@ public class Main extends Application {
 	}
 	
     private Region createContents(WebView map, HBox ctrls) {
-        VBox results = new VBox(20, map, ctrls);
+        VBox results = new VBox(20, ctrls, map);
         results.setAlignment(Pos.CENTER);
         return results;
     }
